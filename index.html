@@ -5,6 +5,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Changing Face Global</title>
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
 
     <style>
         .service-card {
@@ -20,19 +22,25 @@
 <body>
 
 <!-- Navbar -->
-<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+<nav class="navbar navbar-expand-lg navbar-dark">
   <div class="container">
-    <a class="navbar-brand" href="#">Changing Face Global</a>
-    <div>
-      <a class="nav-link d-inline text-white" href="#about">About Us</a>
-      <a class="nav-link d-inline text-white" href="#services">Services</a>
-      <a class="nav-link d-inline text-white" href="#contact">Contact</a>
+    <a class="navbar-brand" href="index.html">Changing Face Global</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="mainNav">
+      <div class="navbar-nav me-auto">
+        <a class="nav-link active" href="index.html">Home</a>
+        <a class="nav-link" href="catering.html">Catering</a>
+        <a class="nav-link" href="cleaning.html">Cleaning</a>
+        <a class="nav-link" href="ppe.html">PPE</a>
+      </div>
     </div>
   </div>
 </nav>
 
 <!-- Hero Section -->
-<section class="bg-dark text-white text-center p-5">
+<section class="bg-dark text-white text-center p-5 site-hero">
     <div class="container">
         <h1 class="display-4">Changing Face Global</h1>
         <p class="lead">Transforming Services, Elevating Standards</p>
@@ -42,39 +50,78 @@
 <!-- About Section -->
 <section id="about" class="py-5">
     <div class="container">
-        <h2 class="mb-4">About Us</h2>
 
-        <h4>Executive Summary</h4>
-        <p>
-            Changing Face Global is a premier provider of personal protective equipment (PPE) solutions based in South Africa. With a strong commitment to quality, safety, and innovation, we specialize in the design, manufacturing, and distribution of a diverse range of locally-made PPE items.
-        </p>
-        <p>
-            Our company has earned a reputation for excellence, reliability, and customer satisfaction, serving a wide array of industries and organizations across the nation.
-        </p>
+        <!-- Section header + intro -->
+        <div class="row align-items-center g-5 mb-5">
+            <div class="col-lg-6">
+                <span class="about-label">Who We Are</span>
+                <h2 class="about-title">Changing Face Global</h2>
+                <p class="about-lead">A premier South African provider of PPE, catering, and cleaning solutions — built on quality, integrity, and a passion for service excellence.</p>
+                <p class="text-muted">From humble beginnings we have grown into a trusted name across multiple industries, serving government departments, municipalities, and private sector organisations nationwide.</p>
+            </div>
+            <div class="col-lg-6">
+                <div class="row g-3">
+                    <div class="col-4">
+                        <div class="about-stat-card">
+                            <div class="about-stat-number">3</div>
+                            <div class="about-stat-label">Divisions</div>
+                        </div>
+                    </div>
+                    <div class="col-4">
+                        <div class="about-stat-card">
+                            <div class="about-stat-number">100%</div>
+                            <div class="about-stat-label">Youth Owned</div>
+                        </div>
+                    </div>
+                    <div class="col-4">
+                        <div class="about-stat-card">
+                            <div class="about-stat-number">ZA</div>
+                            <div class="about-stat-label">Locally Made</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
 
-        <h4 class="mt-4">Company Overview</h4>
-        <p>
-            Changing Face Global was founded with a vision to address the growing need for high quality, locally manufactured PPE solutions in South Africa. Since our inception, we have remained dedicated to our core principles of safety, integrity, and service excellence.
-        </p>
-        <p>
-            Our comprehensive product portfolio includes protective clothing, footwear, headgear, and accessories, all meticulously designed to meet industry standards and exceed customer expectations.
-        </p>
+        <!-- Mission & Values cards -->
+        <div class="row g-4">
+            <div class="col-md-6">
+                <div class="about-card">
+                    <div class="about-card-icon"><i class="fa-solid fa-bullseye"></i></div>
+                    <h5>Our Mission</h5>
+                    <p class="mb-0">To protect and empower individuals through innovative solutions across PPE, catering, and cleaning services — meeting the unique needs of every client with excellence, reliability, and care.</p>
+                </div>
+            </div>
+            <div class="col-md-6">
+                <div class="about-card">
+                    <div class="about-card-icon"><i class="fa-solid fa-gem"></i></div>
+                    <h5>Our Values</h5>
+                    <div class="about-values-row">
+                        <span>Integrity</span>
+                        <span>Quality</span>
+                        <span>Safety</span>
+                        <span>Sustainability</span>
+                        <span>Passion</span>
+                        <span>Reliability</span>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6">
+                <div class="about-card">
+                    <div class="about-card-icon"><i class="fa-solid fa-timeline"></i></div>
+                    <h5>History &amp; Background</h5>
+                    <p class="mb-0">We have grown from humble beginnings to become a leading player across our industries, investing in state-of-the-art facilities and forging strategic partnerships to deliver innovative solutions.</p>
+                </div>
+            </div>
+            <div class="col-md-6">
+                <div class="about-card about-card--dark">
+                    <div class="about-card-icon"><i class="fa-solid fa-handshake"></i></div>
+                    <h5>Why Choose Us</h5>
+                    <p class="mb-0">We are a 100% black youth-owned enterprise registered in South Africa, committed to transforming service standards while creating lasting economic and social impact in our communities.</p>
+                </div>
+            </div>
+        </div>
 
-        <h4 class="mt-4">History and Background</h4>
-        <p>
-            We have grown from humble beginnings to become a leading player in the PPE industry. Our journey began with a commitment to fill the gap in the market for reliable, locally sourced protective gear.
-        </p>
-        <p>
-            Over the years, we have expanded our operations, invested in state-of-the-art manufacturing facilities, and forged strategic partnerships to deliver innovative solutions that prioritize the safety and well-being of our customers.
-        </p>
-
-        <h4 class="mt-4">Mission and Values</h4>
-        <p>
-            At Changing Face Global, our mission is simple yet profound: to protect and empower individuals through innovative PPE solutions.
-        </p>
-        <p>
-            We are guided by a set of core values that define who we are and how we operate. Integrity, quality, safety, and sustainability are the pillars of our business philosophy.
-        </p>
     </div>
 </section>
 
@@ -140,8 +187,34 @@
 </section>
 
 <!-- Footer -->
-<footer class="text-center p-3 bg-black text-white">
-    <p>© 2026 Changing Face Global. All rights reserved.</p>
+<footer class="site-footer">
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-md-4">
+        <h6>Changing Face Global</h6>
+        <p>Transforming services, elevating standards across South Africa.</p>
+        <div class="social-links mt-3">
+          <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <h6>Our Divisions</h6>
+        <a href="catering.html">Catering &amp; Hospitality</a>
+        <a href="cleaning.html">Cleaning &amp; Gardening</a>
+        <a href="ppe.html">PPE Supply</a>
+      </div>
+      <div class="col-md-4">
+        <h6>Contact</h6>
+        <a href="mailto:info@changingfaceglobal.com">info@changingfaceglobal.com</a>
+        <a href="tel:+270000000000">+27 00 000 0000</a>
+      </div>
+    </div>
+    <div class="footer-bottom text-center">
+      &copy; 2026 Changing Face Global. All rights reserved.
+    </div>
+  </div>
 </footer>
 
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
